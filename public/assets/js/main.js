@@ -218,8 +218,8 @@
         id: "reunions",
         num: "01",
         name: "Reunions",
-        short: "Group four hidden connections",
-        desc: "Spot the common thread across sixteen clues—linking laureates, discoveries, institutions, and eras into four clean groups.",
+        short: "24 boards · 4 hidden groups",
+        desc: "Sort 16 archival tiles into 4 hidden thematic groups across 4 difficulty tiers—now expanded to 24 unique Nobel-themed boards (daily play free, unlimited practice with Pro).",
         trivia: {
           q: "Which pair of Nobel laureates are both Canadian-born or Canadian-affiliated Physics winners?",
           options: ["Donna Strickland & Arthur McDonald", "Marie Curie & Niels Bohr", "Enrico Fermi & Max Planck", "Richard Feynman & Kip Thorne"],
@@ -231,8 +231,8 @@
         id: "quartle",
         num: "02",
         name: "Quartle",
-        short: "Interlocking four-part deduction",
-        desc: "Solve compact, interlocking four-board word and clue challenges in tight turn budgets designed for quick daily focus.",
+        short: "24 boards · 20-tile word builder",
+        desc: "Combine 20 letter chunks to discover five hidden four-tile words and constructible bonus words—expanded to 24 verified boards with Pro unlimited practice and best-score stats.",
         trivia: {
           q: "How many Nobel Prize categories are tracked in Laureate's offline archive?",
           options: ["Four categories", "Five categories", "Six categories", "Eight categories"],
@@ -241,11 +241,11 @@
         }
       },
       {
-        id: "mini-crosswords",
+        id: "laureate-mini",
         num: "03",
-        name: "Mini Crosswords",
-        short: "Crisp 5x5 daily grids",
-        desc: "Tactile, bite-sized crosswords blending everyday vocabulary with clever nods to science, literature, and history.",
+        name: "Laureate Mini",
+        short: "24 verified 5×5 crosswords",
+        desc: "Brisk 5×5 daily crosswords blending everyday vocabulary with clever nods to science, literature, and history—now featuring 24 verified grids and Pro fastest-time tracking.",
         trivia: {
           q: "What chemical element discovered by Marie and Pierre Curie is named after Poland?",
           options: ["Radium", "Polonium", "Actinium", "Thorium"],
@@ -254,11 +254,11 @@
         }
       },
       {
-        id: "wordle",
+        id: "laureate-word",
         num: "04",
-        name: "Wordle",
-        short: "Daily 5-letter deduction",
-        desc: "Deduce the daily hidden word with crisp positional feedback and local streak tracking via Android DataStore—no account needed.",
+        name: "Laureate Word",
+        short: "108+ curated 5-letter words",
+        desc: "Deduce a 5-letter Nobel surname or science term in 6 tries from 108 curated words plus dynamic archive surnames—with 1–6 guess distribution tracking in Laureate Pro.",
         trivia: {
           q: "Which five-letter prize category was awarded to Lester B. Pearson in 1957?",
           options: ["PEACE", "ATOMS", "PRIZE", "NOBEL"],
@@ -267,11 +267,11 @@
         }
       },
       {
-        id: "daily-trivia",
+        id: "daily-archive-quiz",
         num: "05",
-        name: "Daily Trivia",
-        short: "Archival & discovery questions",
-        desc: "Fresh daily questions drawn from over a century of Nobel breakthroughs, powered by Laureate's local Room database.",
+        name: "Daily Archive Quiz",
+        short: "40+ offline questions & dynamic rounds",
+        desc: "Five daily multiple-choice questions generated from over a century of cached archive records, backed by 40 curated offline fallback questions and unlimited Pro practice rounds.",
         trivia: {
           q: "Who won the 2013 Nobel Prize in Literature as 'master of the contemporary short story'?",
           options: ["Margaret Atwood", "Alice Munro", "Kazuo Ishiguro", "Annie Ernaux"],
@@ -280,11 +280,11 @@
         }
       },
       {
-        id: "word-challenge",
+        id: "word-search",
         num: "06",
-        name: "Word Challenge",
-        short: "Rotating daily wordplay",
-        desc: "A rotating daily word mode crafted to keep your morning puzzle routine crisp, calm, and completely free of ad interruptions.",
+        name: "Word Search",
+        short: "87+ curated terms · 9×9 grids",
+        desc: "Find hidden laureate surnames and science terms across 9×9 grids powered by 87 curated terms and dynamic archive records, with fastest solve times tracked in Laureate Pro.",
         trivia: {
           q: "Which public read-only API keeps Laureate's local Room archive current when online?",
           options: ["Nobel Prize API v2.1", "Wikipedia Graph API", "OpenLibrary REST v3", "CrossRef Works API"],

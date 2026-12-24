@@ -87,7 +87,7 @@
           </div>
           <div class="doc-meta-item">
             <strong>Effective Date</strong>
-            December 22, 2026
+            December 24, 2026
           </div>
         </div>
       </div>
@@ -100,7 +100,7 @@
         <a class="toc-link" href="#pp-local">2. Local-Only Storage</a>
         <a class="toc-link" href="#pp-api">3. Nobel Prize API v2.1</a>
         <a class="toc-link" href="#pp-not-collected">4. Data Not Collected</a>
-        <a class="toc-link" href="#pp-billing">5. Future Billing Note</a>
+        <a class="toc-link" href="#pp-billing">5. Google Play Billing</a>
         <a class="toc-link" href="#pp-deletion">6. Retention &amp; Deletion</a>
         <a class="toc-link" href="#pp-children">7. Children’s Privacy</a>
         <a class="toc-link" href="#pp-changes">8. Policy Updates</a>
@@ -111,12 +111,12 @@
         <section id="pp-overview" class="policy-section">
           <h2>1. Overview &amp; Scope</h2>
           <p>
-            This Privacy Policy applies to the Android application <strong>Laureate</strong> (<span class="mono">com.laureate.nobelapp</span>), developed and published by <strong>gojopal studio</strong> (<span class="mono">gojopal.ca</span>). It describes what information is stored on your device, what network requests the app makes, and your controls over that data.
+            This Privacy Policy applies to the Android application <strong>Laureate</strong> (<span class="mono">com.laureate.nobelapp</span>), developed and published by <strong>gojopal studio</strong> (<span class="mono">gojopal.ca</span>). It describes what information is stored on your device, what network requests the app makes, how optional Google Play Billing purchases work, and your controls over local data.
           </p>
           <div class="policy-summary-grid">
             <div class="policy-summary-card">
               <strong>No Account Required</strong>
-              <span>Use the full archive and all 6 daily games immediately without signing up.</span>
+              <span>Use the full archive and today’s daily level across all 6 games without signing up.</span>
             </div>
             <div class="policy-summary-card">
               <strong>No Ads or Trackers</strong>
@@ -124,7 +124,7 @@
             </div>
             <div class="policy-summary-card">
               <strong>Local-First Storage</strong>
-              <span>Your settings, cache, and streaks remain strictly on your device.</span>
+              <span>Your archive cache, settings, Pro statistics, and entitlement cache stay on-device.</span>
             </div>
           </div>
         </section>
@@ -135,8 +135,8 @@
             Laureate uses standard Android on-device storage mechanisms to provide fast offline access and remember your progress:
           </p>
           <ul>
-            <li><strong>Android Room Database:</strong> Stores the bundled Nobel Prize seed dataset and any updated archive entries synced from the public Nobel Prize API v2.1, along with local sync metadata.</li>
-            <li><strong>Android DataStore:</strong> Stores app preferences (such as display or theme choices), daily game progress, completion states, and streak counts.</li>
+            <li><strong>Android Room Database:</strong> Stores the bundled Nobel Prize seed dataset, bookmarked laureates, and updated archive entries synced from the public Nobel Prize API v2.1, along with local sync metadata.</li>
+            <li><strong>Android DataStore:</strong> Stores app preferences (theme choices, interest presets, notification schedule), daily game completion states, Pro game statistics (games played, win rates, streaks, personal bests, and guess distribution), and a local offline cache of your Google Play Pro unlock status.</li>
           </ul>
           <p>
             This local data stays on your device. <strong>gojopal studio</strong> does not operate backend user databases and does not upload, sell, or read your personal gameplay history or preferences.
@@ -157,33 +157,34 @@
 
         <section id="pp-not-collected" class="policy-section">
           <h2>4. Information We Do Not Collect or Share</h2>
-          <p>As of the effective date below, Laureate does not collect, share, or sell personal data. Specifically, the app includes:</p>
+          <p>As of the effective date below, <strong>gojopal studio</strong> does not collect, sell, or share personal data on developer servers. Specifically, Laureate includes:</p>
           <ul>
-            <li>No user accounts, sign-in walls, or cloud profiles.</li>
-            <li>No advertising SDKs or personalized ad targeting.</li>
+            <li>No user accounts, sign-in walls, or developer-hosted cloud profiles.</li>
+            <li>No advertising SDKs, Advertising ID (<span class="mono">AD_ID</span>), or personalized ad targeting.</li>
             <li>No third-party analytics, telemetry, or session-replay trackers.</li>
             <li>No collection of precise location, contacts, photos, microphone, or phone state.</li>
           </ul>
         </section>
 
         <section id="pp-billing" class="policy-section">
-          <h2>5. Optional Future Purchases (Google Play Billing)</h2>
+          <h2>5. Optional In-App Purchases (Google Play Billing)</h2>
           <p>
-            Today, Laureate requires no payment or subscription to use its core archive and games. If <strong>gojopal studio</strong> introduces optional paid features, supporter options, or subscriptions in a future update, all transactions will be processed exclusively through <strong>Google Play Billing</strong>.
+            Laureate offers a free base edition (full searchable archive, offline sync, bookmarks, and today’s daily level across all 6 games) alongside an optional one-time <strong>$4.99 Laureate Pro</strong> unlock (<span class="mono">laureate_pro_lifetime</span>) for Game Statistics &amp; Streaks, Unlimited Practice Levels, collector themes, and batch citation export. There are no recurring subscriptions and no ads.
           </p>
           <p>
-            In that scenario, payment card details and billing addresses are handled solely by Google Play—<strong>gojopal studio</strong> will never receive or store your full payment details. Only non-sensitive purchase confirmation or entitlement status provided by Google Play would be used to unlock the features you select.
+            All purchases and restorations are processed exclusively through <strong>Google Play Billing</strong>. Payment card details, billing addresses, and receipts are handled solely by Google Play—<strong>gojopal studio</strong> never receives or stores your payment credentials. Laureate only checks non-sensitive purchase acknowledgement and entitlement status from Google Play (and caches that unlock flag locally in DataStore so Pro features work offline).
           </p>
         </section>
 
         <section id="pp-deletion" class="policy-section">
           <h2>6. Data Retention &amp; Deletion</h2>
           <p>
-            Because Laureate stores archive caches, preferences, and game streaks strictly on your device, you have complete control over retention and deletion:
+            Because Laureate stores archive caches, preferences, and game statistics strictly on your device, you have complete control over retention and deletion:
           </p>
           <ul>
             <li><strong>Reset all app data:</strong> Open Android <em>Settings &rarr; Apps &rarr; Laureate &rarr; Storage &amp; cache &rarr; Clear storage</em>.</li>
             <li><strong>Remove permanently:</strong> Uninstall Laureate from your device to delete its Room database and DataStore files.</li>
+            <li><strong>Restore Pro after reset:</strong> Because your one-time Pro entitlement is tied to your Google Play account, tapping <em>Restore Purchases</em> re-enables Pro without repurchasing.</li>
           </ul>
           <p>
             Because <strong>gojopal studio</strong> does not hold your user data on external servers, there is no remote account to delete.
@@ -200,7 +201,7 @@
         <section id="pp-changes" class="policy-section">
           <h2>8. Changes to This Privacy Policy</h2>
           <p>
-            This policy is effective as of <strong>December 22, 2026</strong>. If Laureate introduces new features that change how data is handled (for example, optional Google Play Billing or cloud sync), this page will be updated with a revised effective date and reflected in the Google Play Data Safety section before or when the update rolls out.
+            This policy is effective as of <strong>December 24, 2026</strong>. If Laureate introduces new features that change how data is handled, this page will be updated with a revised effective date and reflected in the Google Play Data Safety section before or when the update rolls out.
           </p>
         </section>
 
