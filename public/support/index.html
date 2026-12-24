@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Help &amp; Support — Laureate | gojopal studio</title>
+  <meta name="description" content="Help, troubleshooting, and frequently asked questions for Laureate (com.laureate.nobelapp) and gojopal studio—covering offline archive startup, Nobel Prize API syncing, daily games, and data resets." />
+  <link rel="canonical" href="https://gojopal.ca/support/" />
+  <meta property="og:title" content="Help &amp; Support — Laureate | gojopal studio" />
+  <meta property="og:description" content="Searchable FAQ and direct studio support for Laureate (com.laureate.nobelapp) by gojopal studio." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://gojopal.ca/support/" />
+  <meta name="theme-color" content="#f7f4ee" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand" aria-label="gojopal studio home">
+        <img src="/favicon.svg" alt="" width="28" height="28" class="brand-icon" aria-hidden="true" />
+        <span>gojopal studio</span>
+        <span class="brand-sub">gojopal.ca</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          type="button"
+          class="menu-button"
+          id="navMenuToggle"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="/">Studio</a></li>
+          <li><a href="/#laureate">Laureate</a></li>
+          <li><a href="/#capabilities">What We Build</a></li>
+          <li><a href="/privacy/">Privacy Policy</a></li>
+          <li><a href="/support/" aria-current="page">Help &amp; Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="doc-hero">
+      <div class="container">
+        <span class="eyebrow">Documentation &amp; Troubleshooting</span>
+        <h1 class="display-title" style="font-size: clamp(2rem, 1.35rem + 2.4vw, 3.4rem); margin-block-start: 0.85rem;">
+          Help &amp; <em>Support</em>
+        </h1>
+        <p class="lead" style="margin-block-start: 0.9rem;">
+          Answers covering offline archive startup, Nobel Prize API syncing, the 6 daily word &amp; trivia games, resetting local data, and contacting <strong>gojopal studio</strong>.
+        </p>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="support-controls">
+        <div class="support-controls-top">
+          <div class="search-wrap">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="20" y1="20" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="faqSearch"
+              class="search-input"
+              placeholder="Search FAQs (e.g., offline, streaks, Wordle, reset, billing)…"
+              aria-label="Search help articles"
+            />
+          </div>
+
+          <button type="button" id="toggleAllFaqs" class="btn-subtle" aria-expanded="false">
+            Expand all
+          </button>
+        </div>
+
+        <div class="filter-row" id="faqFilters" role="tablist" aria-label="FAQ categories">
+          <button type="button" class="filter-chip active" data-cat="All" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-chip" data-cat="Archive & Offline" role="tab" aria-selected="false">Archive &amp; Offline</button>
+          <button type="button" class="filter-chip" data-cat="Daily Games" role="tab" aria-selected="false">Daily Games</button>
+          <button type="button" class="filter-chip" data-cat="Data & Privacy" role="tab" aria-selected="false">Data &amp; Privacy</button>
+          <button type="button" class="filter-chip" data-cat="Billing" role="tab" aria-selected="false">Billing</button>
+          <button type="button" class="filter-chip" data-cat="Troubleshooting" role="tab" aria-selected="false">Troubleshooting</button>
+        </div>
+      </div>
+
+      <!-- Native <details> Accordion (Modern Web Guidance) -->
+      <section id="faqAccordion" class="faq-accordion" aria-label="Frequently asked questions">
+        <details class="faq-details" data-category="Archive & Offline" open>
+          <summary>
+            <span class="faq-summary-text">
+              <span class="faq-cat-label">Archive &amp; Offline</span>
+              <span class="faq-question">How does Laureate work offline on first launch?</span>
+            </span>
+          </summary>
+          <div class="faq-answer">
+            <p>
+              Laureate ships with a bundled seed dataset so the archive is searchable right away—even if you open the app on a plane or without Wi-Fi or mobile data. Everything is stored locally in an on-device Android Room database so browsing and searching stay fast and reliable offline.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-details" data-category="Archive & Offline">
+          <summary>
+            <span class="faq-summary-text">
+              <span class="faq-cat-label">Archive &amp; Offline</span>
+              <span class="faq-question">How does live archive syncing with the Nobel Prize API work?</span>
+            </span>
+          </summary>
+          <div class="faq-answer">
+            <p>
+              When your device has an internet connection, Laureate can perform read-only HTTPS requests to the public <strong>Nobel Prize API v2.1</strong> (<span class="mono">api.nobelprize.org</span>) to pull newly announced or updated prize records into your local Room database.
+            </p>
+            <ul>
+              <li>If you are offline or the API is temporarily unavailable, Laureate keeps serving your cached local archive without interrupting you.</li>
+              <li>No personal data, login, or gameplay history is sent during sync requests.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="faq-details" data-category="Daily Games">
+          <summary>
+            <span class="faq-summary-text">
+              <span class="faq-cat-label">Daily Games</span>
+              <span class="faq-question">What are the 6 daily word and trivia games included in Laureate?</span>
+            </span>
+          </summary>
+          <div class="faq-answer">
+            <p>Laureate features 6 bite-sized daily games inspired by classic wordplay and Nobel Prize history:</p>
+            <ul>
+              <li><strong>Reunions:</strong> Group related clues and concepts into their matching sets.</li>
+              <li><strong>Quartle:</strong> Solve interlocking word or clue challenges in limited attempts.</li>
+              <li><strong>Mini Crosswords:</strong> Compact daily crosswords designed to finish in a few minutes.</li>
+              <li><strong>Wordle:</strong> Deduce the daily hidden word using letter-position feedback.</li>
+              <li><strong>Daily Trivia &amp; Word Challenge:</strong> Rotating daily challenges drawn from general and archival knowledge.</li>
+            </ul>
+            <p>Check each game’s in-app info icon for exact turn counts, scoring rules, and hints.</p>
+          </div>
+        </details>
+
+        <details class="faq-details" data-category="Daily Games">
+          <summary>
+            <span class="faq-summary-text">
+              <span class="faq-cat-label">Daily Games</span>
+              <span class="faq-question">How are daily streaks tracked, and do streaks require an account?</span>
+            </span>
+          </summary>
+          <div class="faq-answer">
+            <p>No account is required. Daily completions, progress, and streaks are stored locally on your device using Android DataStore:</p>
+            <ul>
+              <li>Completing a daily puzzle offline still counts toward your streak.</li>
+              <li>Uninstalling Laureate or clearing its app storage will reset your local streaks.</li>
+              <li>Streaks do not currently sync automatically across separate phones or tablets.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="faq-details" data-category="Data & Privacy">
+          <summary>
+            <span class="faq-summary-text">
+              <span class="faq-cat-label">Data &amp; Privacy</span>
+              <span class="faq-question">How do I clear cached archive data or reset my local progress?</span>
+            </span>
+          </summary>
+          <div class="faq-answer">
+            <p>Because Laureate keeps your data locally on your device, you can reset it anytime through Android system settings:</p>
+            <ul>
+              <li><strong>Android Settings &rarr; Apps &rarr; Laureate &rarr; Storage &amp; cache &rarr; Clear storage</strong> (wipes synced cache, preferences, and game streaks, returning the app to a fresh seed state).</li>
+              <li>Use <strong>Clear cache</strong> if you only want to remove temporary system cache without resetting your streaks.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="faq-details" data-category="Billing">
+          <summary>
+            <span class="faq-summary-text">
+              <span class="faq-cat-label">Billing</span>
+              <span class="faq-question">Does Laureate require a subscription or payment today?</span>
+            </span>
+          </summary>
+          <div class="faq-answer">
+            <p>
+              No. There are no ads, accounts, or required subscriptions today. If optional paid features, supporter tiers, or subscriptions are added in a future update, they will be processed and managed entirely through <strong>Google Play</strong>. You’ll be able to review, change, or cancel any future subscription directly inside <em>Google Play Store &rarr; Profile icon &rarr; Payments &amp; subscriptions</em>.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-details" data-category="Troubleshooting">
+          <summary>
+            <span class="faq-summary-text">
+              <span class="faq-cat-label">Troubleshooting</span>
+              <span class="faq-question">What should I do if archive updates aren’t loading or a screen looks stuck?</span>
+            </span>
+          </summary>
+          <div class="faq-answer">
+            <p>Try these quick checks in order:</p>
+            <ul>
+              <li>Confirm you have an active Wi-Fi or cellular connection (the public Nobel Prize API v2.1 may occasionally experience brief downtime).</li>
+              <li>Force-close Laureate and reopen it so the app starts cleanly from your local Room cache.</li>
+              <li>Verify you are running the latest version of Laureate from Google Play.</li>
+              <li>If the issue persists, send your device model, Android version, and a short description of the issue to <span class="mono">gojopal@gmail.com</span>.</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+
+      <div id="faqEmpty" class="empty-state" hidden>
+        No matching help topics found. Try clearing your search filter or email <span class="mono">gojopal@gmail.com</span>.
+      </div>
+
+      <section class="support-card" aria-labelledby="direct-support-heading">
+        <div>
+          <span class="eyebrow">Direct Studio Support</span>
+          <h2 id="direct-support-heading" class="section-title" style="font-size: clamp(1.55rem, 1.15rem + 1.2vw, 2.15rem); margin-block-start: 0.5rem;">
+            Still need a hand?
+          </h2>
+          <p class="lead" style="font-size: 0.96rem; margin-block-start: 0.7rem;">
+            When reporting a bug or sync issue, including your Android version, device model, and a short description helps us reproduce and fix it quickly.
+          </p>
+          <div class="hero-actions" style="margin-block-start: 1.35rem;">
+            <button
+              type="button"
+              class="btn btn-primary copy-btn"
+              id="copyBugTemplateBtn"
+              data-copy="App: Laureate (com.laureate.nobelapp)&#10;Device model: &#10;Android version: &#10;App version: &#10;Issue summary: &#10;Steps to reproduce: "
+              data-label="Bug report template copied"
+            >
+              Copy Bug Report Template
+            </button>
+            <a href="/privacy/" class="btn btn-secondary">View Privacy Policy</a>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 0.9rem;">
+          <span class="eyebrow">Contact Email</span>
+          <div class="email-chip">
+            <span class="mono" style="font-weight: 600;">gojopal@gmail.com</span>
+            <button type="button" class="btn-subtle copy-btn" id="copySupportEmailBtn" data-copy="gojopal@gmail.com" data-label="Support email copied">Copy</button>
+          </div>
+          <div class="note-box">
+            <strong>Response note:</strong> No personal account data is stored on our servers—include your device model and Android version so we can reproduce any issue.
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>gojopal studio</strong>
+        <span>&copy; 2026 gojopal studio &middot; gojopal.ca</span>
+        <span class="mono" style="font-size: 0.78rem;">com.laureate.nobelapp</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="/">Studio</a>
+        <a href="/#laureate">Laureate</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/support/">Help &amp; Support</a>
+        <a href="https://github.com/gojopal-lab/gojopal.ca" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>

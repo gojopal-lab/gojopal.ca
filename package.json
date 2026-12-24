@@ -1,0 +1,13 @@
+{
+  "name": "gojopal-ca",
+  "version": "1.0.0",
+  "private": true,
+  "description": "gojopal studio official website — AI-assisted apps, web pages, and games, featuring Laureate.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
